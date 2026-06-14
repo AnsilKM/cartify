@@ -217,11 +217,6 @@ fun ProductScreenContent(
                                     quantityInCart = cartQty,
                                     onAddClick = {
                                         onEvent(ProductEvent.AddToCart(product))
-                                        Toast.makeText(
-                                            context,
-                                            "${product.itemName} added to cart",
-                                            Toast.LENGTH_SHORT
-                                        ).show()
                                     },
                                     onIncrease = {
                                         onEvent(ProductEvent.IncreaseQuantity(product.itemId))
