@@ -101,7 +101,7 @@ class ProductViewModel @Inject constructor(
             } catch (e: Exception) {
                 _uiState.value = _uiState.value.copy(
                     isLoading = false,
-                    error = e.message
+                    error = "Check your network connection"
                 )
             }
         }
