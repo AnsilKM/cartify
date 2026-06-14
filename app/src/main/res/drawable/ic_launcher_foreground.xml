@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer bag handle / arc -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 44 42 C 44 26, 64 26, 64 42" />
+
+    <!-- Bag body -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 34 42 L 74 42 C 77 42, 79 44, 78.5 47 L 73.5 82 C 73 85, 71 87, 68 87 L 40 87 C 37 87, 35 85, 34.5 82 L 29.5 47 C 29 44, 31 42, 34 42 Z" />
+        
+    <!-- Embossed letter "C" inside bag -->
+    <path
+        android:strokeColor="#232323"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 58 55 C 50 55, 46 60, 46 65 C 46 70, 50 75, 58 75" />
+</vector>
